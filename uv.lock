@@ -3203,7 +3203,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "crewai", extras = ["tools", "google-genai"], specifier = ">=1.15.50,<2.0.0" }]
+requires-dist = [{ name = "crewai", extras = ["google-genai", "tools"], specifier = ">=1.15.50,<2.0.0" }]
 
 [[package]]
 name = "referencing"
