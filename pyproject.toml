@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "real_estate_crew"
 version = "0.1.0"
 description = "Real Estate Multi-Agent Crew"
