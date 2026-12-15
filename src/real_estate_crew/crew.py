@@ -73,7 +73,5 @@ class RealEstateCrew:
             tasks=self.tasks,
             process=Process.sequential,
             verbose=True,
-        )
-    t2 = Task(description="Analyze the research findings on {topic} and identify key investment takeaways, opportunities, and risks.", expected_output="Structured investment analysis summary.", agent=analyst)
-    t3 = Task(description="Create a polished, engaging LinkedIn post summarizing the investment insights on {topic} with a strong hook and call to action.", expected_output="Ready-to-publish LinkedIn post.", agent=writer)
+        )t="Ready-to-publish LinkedIn post.", agent=writer)
     return Crew(agents=[researcher, analyst, writer], tasks=[t1, t2, t3], process=Process.sequential, verbose=True)
